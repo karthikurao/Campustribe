@@ -1,0 +1,6 @@
+sftp-config.json
+.env
+.env.*
+*.pem
+*.key
+.DS_Store
